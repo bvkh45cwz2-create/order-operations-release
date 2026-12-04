@@ -1,4 +1,9 @@
 {
   "schema": 1,
-  "approved": []
+  "approved": [
+    {
+      "digest": "27d0a146b5cd4272ba424d9774bcc428eb91da284d4d7ac61c1d984fd7cb7856",
+      "approved_at": "2026-12-04T02:13:00+00:00"
+    }
+  ]
 }
